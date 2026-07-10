@@ -38,3 +38,7 @@ Then open **AI Operator settings** in the admin, enter your license key + site s
 ## License
 
 GPL-2.0-or-later.
+
+## Support
+
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=dayongfan&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/dayongfan)
