@@ -1,16 +1,28 @@
 {
   "name": "emdash-plugin-paibao-operator",
-  "version": "0.1.0",
-  "description": "AI content operator (GEO) plugin for EmDash CMS — embeds the Paibao AI Operator console, gated by a subscription license key.",
+  "version": "0.2.0",
+  "description": "AI 运营官 (GEO content operator) plugin for EmDash 0.22 — native React admin page embedding the paibao.ai operator console, gated by subscription license.",
   "type": "module",
-  "main": "dist/index.mjs",
   "exports": {
-    ".": { "import": "./dist/index.mjs" },
-    "./sandbox": "./dist/sandbox-entry.mjs"
+    ".": { "types": "./dist/index.d.mts", "import": "./dist/index.mjs" },
+    "./plugin": { "import": "./dist/plugin.mjs" },
+    "./admin": { "import": "./dist/admin.mjs" }
   },
   "files": ["dist"],
   "license": "GPL-2.0-or-later",
+  "scripts": { "build": "tsdown" },
   "peerDependencies": {
-    "emdash": "^0.7.0"
+    "emdash": ">=0.22.0",
+    "react": ">=18",
+    "react-dom": ">=18",
+    "@emdash-cms/admin": ">=0.22.0"
+  },
+  "devDependencies": {
+    "tsdown": "^0.22.3",
+    "typescript": "^5",
+    "@types/react": "^19",
+    "emdash": "^0.22.0",
+    "@emdash-cms/admin": "^0.22.0",
+    "react": "^19"
   }
 }

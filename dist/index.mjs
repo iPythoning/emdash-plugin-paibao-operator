@@ -1,19 +1,22 @@
-/**
- * Manifest layer (trusted) — declares the plugin's identity, capabilities, allowed network
- * hosts, the sandbox entrypoint, and the admin page. Per EmDash 0.7 plugins are two-layer:
- * this manifest + a sandboxed `./sandbox` entry (definePlugin).
- */
-function emdashPaibaoOperator() {
+//#region src/index.ts
+const ID = "paibao-operator";
+const VERSION = "0.2.0";
+function emdashPaibaoOperator(options = {}) {
 	return {
-		id: "paibao-operator",
-		version: "0.1.0",
+		id: ID,
+		version: VERSION,
+		format: "native",
+		entrypoint: "emdash-plugin-paibao-operator/plugin",
+		adminEntry: "emdash-plugin-paibao-operator/admin",
+		options,
 		capabilities: ["network:fetch"],
-		allowedHosts: ["console.paibao.ai"],
-		entrypoint: "emdash-plugin-paibao-operator/sandbox",
-		format: "standard",
-		options: {},
-		adminPages: [{ path: "/operator", label: "AI Operator", icon: "sparkles" }],
+		allowedHosts: ["console.paibao.ai", "operator.paibao.ai"],
+		adminPages: [{
+			path: "/operator",
+			label: "AI 运营官",
+			icon: "sparkles"
+		}]
 	};
 }
-
+//#endregion
 export { emdashPaibaoOperator as default, emdashPaibaoOperator };
