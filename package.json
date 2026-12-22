@@ -9,7 +9,7 @@
     "./admin": { "import": "./dist/admin.mjs" }
   },
   "files": ["dist"],
-  "license": "GPL-2.0-or-later",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": { "build": "tsdown" },
   "peerDependencies": {
     "emdash": ">=0.22.0",
